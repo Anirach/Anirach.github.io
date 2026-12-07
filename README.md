@@ -66,10 +66,21 @@ A static site with no build step buys simplicity and pays for it in one specific
 | [`thoughts/`](thoughts/) | The **Thoughts** catalog — 39 essay cards in 3 series, each linking `../blog/<slug>.html` |
 | [`publications/`](publications/) | The academic record: the Springer book *Libraries in Transformation*, 8 book chapters, selected publications |
 | [`books/`](books/) | Four works, each with a detail page — *One Day of Light* (free EN/TH PDFs), the novel *Three Old Men*, and two complete bilingual manuscripts |
-| [`projects/`](projects/) | Live apps, each verified working before it ships, and research-code repositories |
+| [`projects/`](projects/) | Four healthcare research workspaces, live apps and research-code repositories |
 | [`news/`](news/) | Reverse-chronological timeline of publications, talks and appointments |
 
 > **The posts never move.** Every post is `blog/<slug>.html`, including the 39 essays that `/thoughts/` catalogues. The 2026-09-08 split separated the two *catalogs*, not the files.
+
+### Healthcare research portfolio
+
+The homepage's selected-work gallery and [`projects/#healthcare-research`](projects/#healthcare-research) feature four public research workspaces, with bilingual descriptions and direct project links.
+
+| Project | Research focus |
+|:---|:---|
+| [**NCD-CIE**](https://ncd-cie.anirach.com/) | Longitudinal biomarkers, proposed causal pathways and modeled intervention scenarios for noncommunicable diseases |
+| [**ThalX**](https://thalx.anirach.com/) | Beta thalassemia and hemoglobin E exploration through synthetic Thai cohorts, treatment scenarios and molecular views |
+| [**BDMS-DLBCL**](https://bdms-dlbcl.anirach.com/) | CAR T-cell therapy outcomes in diffuse large B-cell lymphoma, cohort review, early complications and model methods |
+| [**Colorectal CAR-T**](https://colo-car-t.anirach.com/) | Day-28 prognosis exploration for metastatic colorectal cancer using simulated cohorts and what-if comparisons |
 
 ---
 
