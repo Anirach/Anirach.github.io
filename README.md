@@ -306,6 +306,10 @@ Both labs are **offline by default**: fixtures need no SDK, credentials, network
 
 ## 🛠️ Common Workflows
 
+### Refresh profile figures
+
+Profile metrics are dated snapshots. Verify the **All** column on [Google Scholar](https://scholar.google.co.th/citations?user=htY3F_IAAAAJ&hl=en), then update the homepage portrait badge, citation tile, research introduction and verification date, plus the metrics line on `publications/index.html`. Keep the bilingual resource count aligned with the two catalogs. The 34-year KMUTNB career (1992–2026) is a completed appointment period, rather than a counter to increment each year.
+
 ### Add a post
 
 A post is not one file. It is a file **plus** a cover, a share card, a thumb, a catalog card, counters, its neighbours' nav links, a feed item, a sitemap entry and an `llms.txt` line — **in two language tracks**, with no build step to catch a miss. The full recipe, including which of the four navigation patterns applies, is in [`blog-post/SKILL.md`](.claude/skills/blog-post/SKILL.md). Start from `.claude/skills/page-design/assets/post-template.html`, the repo's single canonical template.
