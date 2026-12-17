@@ -66,10 +66,14 @@ A static site with no build step buys simplicity and pays for it in one specific
 | [`thoughts/`](thoughts/) | The **Thoughts** catalog — 39 essay cards in 3 series, each linking `../blog/<slug>.html` |
 | [`publications/`](publications/) | The academic record: the Springer book *Libraries in Transformation*, 8 book chapters, selected publications |
 | [`books/`](books/) | Four works, each with a detail page — *One Day of Light* (free EN/TH PDFs), the novel *Three Old Men*, and two complete bilingual manuscripts |
-| [`projects/`](projects/) | Four healthcare research workspaces, live apps and research-code repositories |
+| [`projects/`](projects/) | The GraphLearner robot learning lab, four healthcare research workspaces, live apps and research-code repositories |
 | [`news/`](news/) | Reverse-chronological timeline of publications, talks and appointments |
 
 > **The posts never move.** Every post is `blog/<slug>.html`, including the 39 essays that `/thoughts/` catalogues. The 2026-09-08 split separated the two *catalogs*, not the files.
+
+### Robotics & learning
+
+[**GraphLearner — Robot learning lab**](https://robot-graphlearner.anirach.com/) is featured on the homepage and in [`projects/#robotics-learning`](projects/#robotics-learning). Simulated block-stacking experiments in MuJoCo compare predictions with observed motion and connect learned rules to their evidence, with live progress and 3D replays.
 
 ### Healthcare research portfolio
 
@@ -243,7 +247,7 @@ python3 .claude/skills/blog-post/assets/verify-wiring.py     # blog post wiring
 ├── blog/                   # the Tutorials catalog + all 177 post files
 ├── thoughts/               # the Thoughts catalog (39 cards → ../blog/)
 ├── books/ publications/ projects/ news/     # one self-contained index.html each
-├── images/                 # 557 files — covers, thumbs, share cards, figures, posters
+├── images/                 # Covers, thumbs, share cards, project previews, figures and posters
 ├── examples/               # the two runnable tutorial labs (teaching source, not a site dependency)
 ├── downloads/              # the reviewed lab ZIPs
 ├── scripts/                # 20 generators, motif modules and sweeps
